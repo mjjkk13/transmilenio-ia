@@ -1,0 +1,53 @@
+$ python main.py -o "Portal Suba" -d "Universidades" --comparar
+Base de conocimiento: 146 hechos iniciales, 8 reglas, 378 hechos deducidos por encadenamiento hacia adelante.
+  Estrato 0, ciclo 1: 136 hechos nuevos
+  Estrato 0, ciclo 2: 78 hechos nuevos
+  Estrato 0, ciclo 3: 28 hechos nuevos
+  Estrato 0, ciclo 4: 0 hechos nuevos
+  Estrato 1, ciclo 1: 136 hechos nuevos
+  Estrato 1, ciclo 2: 0 hechos nuevos
+Consulta: Portal Suba -> Universidades
+
+=== A* ===
+Recorrido: Portal Suba -> 21 Ángeles -> Suba Av. Boyacá -> Niza Calle 127 -> Suba Calle 100 -> Rionegro -> San Martín -> NQS Calle 75 -> Av. Chile -> Simón Bolívar -> Campín -> U. Nacional -> Av. El Dorado -> Centro Memoria -> Universidades
+Indicaciones:
+  1. Tome la troncal C (Suba) en Portal Suba y baje en NQS Calle 75 (7 estaciones).
+  2. Haga transbordo y tome la troncal E (NQS Central) en NQS Calle 75 y baje en Av. El Dorado (5 estaciones).
+  3. Haga transbordo y tome la troncal K (Calle 26) en Av. El Dorado y baje en Universidades (2 estaciones).
+Tiempo estimado: 63.7 min | Estaciones recorridas: 14 | Transbordos: 2
+Nodos expandidos: 18 | Nodos generados: 23 | Tiempo de cómputo: 0.06 ms
+
+=== Costo uniforme (Dijkstra) ===
+Recorrido: Portal Suba -> 21 Ángeles -> Suba Av. Boyacá -> Niza Calle 127 -> Suba Calle 100 -> Rionegro -> San Martín -> NQS Calle 75 -> Av. Chile -> Simón Bolívar -> Campín -> U. Nacional -> Av. El Dorado -> Centro Memoria -> Universidades
+Indicaciones:
+  1. Tome la troncal C (Suba) en Portal Suba y baje en NQS Calle 75 (7 estaciones).
+  2. Haga transbordo y tome la troncal E (NQS Central) en NQS Calle 75 y baje en Av. El Dorado (5 estaciones).
+  3. Haga transbordo y tome la troncal K (Calle 26) en Av. El Dorado y baje en Universidades (2 estaciones).
+Tiempo estimado: 63.7 min | Estaciones recorridas: 14 | Transbordos: 2
+Nodos expandidos: 24 | Nodos generados: 31 | Tiempo de cómputo: 0.03 ms
+
+=== Voraz (primero el mejor) ===
+Recorrido: Portal Suba -> 21 Ángeles -> Suba Av. Boyacá -> Niza Calle 127 -> Suba Calle 100 -> Rionegro -> San Martín -> NQS Calle 75 -> Av. Chile -> Simón Bolívar -> Campín -> U. Nacional -> Av. El Dorado -> Centro Memoria -> Universidades
+Indicaciones:
+  1. Tome la troncal C (Suba) en Portal Suba y baje en NQS Calle 75 (7 estaciones).
+  2. Haga transbordo y tome la troncal E (NQS Central) en NQS Calle 75 y baje en Av. El Dorado (5 estaciones).
+  3. Haga transbordo y tome la troncal K (Calle 26) en Av. El Dorado y baje en Universidades (2 estaciones).
+Tiempo estimado: 63.7 min | Estaciones recorridas: 14 | Transbordos: 2
+Nodos expandidos: 14 | Nodos generados: 21 | Tiempo de cómputo: 0.03 ms
+
+=== Amplitud (BFS) ===
+Recorrido: Portal Suba -> 21 Ángeles -> Suba Av. Boyacá -> Niza Calle 127 -> Suba Calle 100 -> Rionegro -> San Martín -> NQS Calle 75 -> Av. Chile -> Simón Bolívar -> Campín -> U. Nacional -> Av. El Dorado -> Centro Memoria -> Universidades
+Indicaciones:
+  1. Tome la troncal C (Suba) en Portal Suba y baje en NQS Calle 75 (7 estaciones).
+  2. Haga transbordo y tome la troncal E (NQS Central) en NQS Calle 75 y baje en Av. El Dorado (5 estaciones).
+  3. Haga transbordo y tome la troncal K (Calle 26) en Av. El Dorado y baje en Universidades (2 estaciones).
+Tiempo estimado: 63.7 min | Estaciones recorridas: 14 | Transbordos: 2
+Nodos expandidos: 18 | Nodos generados: 23 | Tiempo de cómputo: 0.03 ms
+
+=== Resumen comparativo ===
+Algoritmo                       Min  Est.  Transb.  Expand.
+A*                             63.7    14        2       18
+Costo uniforme (Dijkstra)      63.7    14        2       24
+Voraz (primero el mejor)       63.7    14        2       14
+Amplitud (BFS)                 63.7    14        2       18
+[código de salida: 0]

@@ -1,0 +1,23 @@
+$ python main.py -o "Portal Norte" -d "Portal Américas" --cerrar "Av. Jiménez"
+Base de conocimiento: 147 hechos iniciales, 8 reglas, 370 hechos deducidos por encadenamiento hacia adelante.
+  Estrato 0, ciclo 1: 136 hechos nuevos
+  Estrato 0, ciclo 2: 78 hechos nuevos
+  Estrato 0, ciclo 3: 28 hechos nuevos
+  Estrato 0, ciclo 4: 0 hechos nuevos
+  Estrato 1, ciclo 1: 128 hechos nuevos
+  Estrato 1, ciclo 2: 0 hechos nuevos
+Estaciones cerradas: Av. Jiménez
+Consulta: Portal Norte -> Portal Américas
+
+=== A* ===
+Recorrido: Portal Norte -> Toberín -> Calle 146 -> Alcalá -> Calle 127 -> Calle 100 -> Calle 85 -> Héroes -> Calle 76 -> Calle 72 -> Calle 57 -> Calle 45 -> Calle 26 -> Centro Memoria -> Av. El Dorado -> CAD -> Paloquemao -> Ricaurte -> Puente Aranda -> Marsella -> Banderas -> Patio Bonito -> Portal Américas
+Indicaciones:
+  1. Tome la troncal B (Autonorte) en Portal Norte y baje en Héroes (7 estaciones).
+  2. Haga transbordo y tome la troncal A (Caracas) en Héroes y baje en Calle 26 (5 estaciones).
+  3. Camine desde Calle 26 hasta Centro Memoria.
+  4. Haga transbordo y tome la troncal K (Calle 26) en Centro Memoria y baje en Av. El Dorado (1 estación).
+  5. Haga transbordo y tome la troncal E (NQS Central) en Av. El Dorado y baje en Ricaurte (3 estaciones).
+  6. Haga transbordo y tome la troncal F (Américas) en Ricaurte y baje en Portal Américas (5 estaciones).
+Tiempo estimado: 116.4 min | Estaciones recorridas: 22 | Transbordos: 4
+Nodos expandidos: 54 | Nodos generados: 58 | Tiempo de cómputo: 0.11 ms
+[código de salida: 0]

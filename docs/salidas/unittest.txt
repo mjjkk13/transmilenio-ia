@@ -1,0 +1,27 @@
+test_cierre_r8 (test_sistema.TestBaseConocimiento.test_cierre_r8) ... ok
+test_red_conexa (test_sistema.TestBaseConocimiento.test_red_conexa) ... ok
+test_simetria_r1_r2 (test_sistema.TestBaseConocimiento.test_simetria_r1_r2) ... ok
+test_transferencias_r6 (test_sistema.TestBaseConocimiento.test_transferencias_r6) ... ok
+test_a_estrella_igual_a_dijkstra (test_sistema.TestBusqueda.test_a_estrella_igual_a_dijkstra)
+A* con heurística admisible encuentra el mismo costo óptimo que UCS. ... ok
+test_bfs_minimiza_estaciones (test_sistema.TestBusqueda.test_bfs_minimiza_estaciones) ... ok
+test_desvio_por_cierre (test_sistema.TestBusqueda.test_desvio_por_cierre) ... ok
+test_estacion_cerrada_como_origen (test_sistema.TestBusqueda.test_estacion_cerrada_como_origen) ... ok
+test_heuristica_admisible_todos_los_pares (test_sistema.TestBusqueda.test_heuristica_admisible_todos_los_pares)
+h(n) nunca supera el costo real óptimo (verificado en todos los pares). ... ok
+test_heuristica_consistente (test_sistema.TestBusqueda.test_heuristica_consistente) ... ok
+test_origen_igual_destino (test_sistema.TestBusqueda.test_origen_igual_destino) ... ok
+test_penalizacion_transbordo (test_sistema.TestBusqueda.test_penalizacion_transbordo) ... ok
+test_sin_ruta (test_sistema.TestBusqueda.test_sin_ruta)
+Si se cierra la única salida de un portal no hay ruta. ... ok
+test_nombres_sin_tildes (test_sistema.TestEntrada.test_nombres_sin_tildes) ... ok
+test_sugerencias (test_sistema.TestEntrada.test_sugerencias) ... ok
+test_encadenamiento_transitivo (test_sistema.TestMotorInferencia.test_encadenamiento_transitivo)
+Regla recursiva: alcanzable es la clausura transitiva de arista. ... ok
+test_negacion_por_fallo (test_sistema.TestMotorInferencia.test_negacion_por_fallo) ... ok
+test_unificacion (test_sistema.TestMotorInferencia.test_unificacion) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.585s
+
+OK

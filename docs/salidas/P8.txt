@@ -1,0 +1,51 @@
+$ python main.py -o "Portal Suba" -d "Campín" --explicar
+Base de conocimiento: 146 hechos iniciales, 8 reglas, 378 hechos deducidos por encadenamiento hacia adelante.
+  Estrato 0, ciclo 1: 136 hechos nuevos
+  Estrato 0, ciclo 2: 78 hechos nuevos
+  Estrato 0, ciclo 3: 28 hechos nuevos
+  Estrato 0, ciclo 4: 0 hechos nuevos
+  Estrato 1, ciclo 1: 136 hechos nuevos
+  Estrato 1, ciclo 2: 0 hechos nuevos
+Consulta: Portal Suba -> Campín
+
+=== A* ===
+Recorrido: Portal Suba -> 21 Ángeles -> Suba Av. Boyacá -> Niza Calle 127 -> Suba Calle 100 -> Rionegro -> San Martín -> NQS Calle 75 -> Av. Chile -> Simón Bolívar -> Campín
+Indicaciones:
+  1. Tome la troncal C (Suba) en Portal Suba y baje en NQS Calle 75 (7 estaciones).
+  2. Haga transbordo y tome la troncal E (NQS Central) en NQS Calle 75 y baje en Campín (3 estaciones).
+Tiempo estimado: 42.4 min | Estaciones recorridas: 10 | Transbordos: 1
+Nodos expandidos: 11 | Nodos generados: 13 | Tiempo de cómputo: 0.04 ms
+
+=== Explicación (encadenamiento de reglas que justifica la ruta) ===
+• transitable(Portal Suba, 21 Ángeles, C (Suba), 3.88)  [deducido por R8: una conexión es transitable si ninguno de sus extremos está cerrado]
+   • conexion(Portal Suba, 21 Ángeles, C (Suba), 3.88)  [deducido por R1: un tramo de troncal conecta A con B]
+      • tramo(Portal Suba, 21 Ángeles, C (Suba), 3.88)  [hecho de la base]
+• transitable(21 Ángeles, Suba Av. Boyacá, C (Suba), 5.54)  [deducido por R8: una conexión es transitable si ninguno de sus extremos está cerrado]
+   • conexion(21 Ángeles, Suba Av. Boyacá, C (Suba), 5.54)  [deducido por R1: un tramo de troncal conecta A con B]
+      • tramo(21 Ángeles, Suba Av. Boyacá, C (Suba), 5.54)  [hecho de la base]
+• transitable(Suba Av. Boyacá, Niza Calle 127, C (Suba), 5.11)  [deducido por R8: una conexión es transitable si ninguno de sus extremos está cerrado]
+   • conexion(Suba Av. Boyacá, Niza Calle 127, C (Suba), 5.11)  [deducido por R1: un tramo de troncal conecta A con B]
+      • tramo(Suba Av. Boyacá, Niza Calle 127, C (Suba), 5.11)  [hecho de la base]
+• transitable(Niza Calle 127, Suba Calle 100, C (Suba), 6.27)  [deducido por R8: una conexión es transitable si ninguno de sus extremos está cerrado]
+   • conexion(Niza Calle 127, Suba Calle 100, C (Suba), 6.27)  [deducido por R1: un tramo de troncal conecta A con B]
+      • tramo(Niza Calle 127, Suba Calle 100, C (Suba), 6.27)  [hecho de la base]
+• transitable(Suba Calle 100, Rionegro, C (Suba), 4.16)  [deducido por R8: una conexión es transitable si ninguno de sus extremos está cerrado]
+   • conexion(Suba Calle 100, Rionegro, C (Suba), 4.16)  [deducido por R1: un tramo de troncal conecta A con B]
+      • tramo(Suba Calle 100, Rionegro, C (Suba), 4.16)  [hecho de la base]
+• transitable(Rionegro, San Martín, C (Suba), 2.59)  [deducido por R8: una conexión es transitable si ninguno de sus extremos está cerrado]
+   • conexion(Rionegro, San Martín, C (Suba), 2.59)  [deducido por R1: un tramo de troncal conecta A con B]
+      • tramo(Rionegro, San Martín, C (Suba), 2.59)  [hecho de la base]
+• transitable(San Martín, NQS Calle 75, C (Suba), 2.55)  [deducido por R8: una conexión es transitable si ninguno de sus extremos está cerrado]
+   • conexion(San Martín, NQS Calle 75, C (Suba), 2.55)  [deducido por R1: un tramo de troncal conecta A con B]
+      • tramo(San Martín, NQS Calle 75, C (Suba), 2.55)  [hecho de la base]
+• transitable(NQS Calle 75, Av. Chile, E (NQS Central), 2.97)  [deducido por R8: una conexión es transitable si ninguno de sus extremos está cerrado]
+   • conexion(NQS Calle 75, Av. Chile, E (NQS Central), 2.97)  [deducido por R1: un tramo de troncal conecta A con B]
+      • tramo(NQS Calle 75, Av. Chile, E (NQS Central), 2.97)  [hecho de la base]
+• transitable(Av. Chile, Simón Bolívar, E (NQS Central), 3.31)  [deducido por R8: una conexión es transitable si ninguno de sus extremos está cerrado]
+   • conexion(Av. Chile, Simón Bolívar, E (NQS Central), 3.31)  [deducido por R1: un tramo de troncal conecta A con B]
+      • tramo(Av. Chile, Simón Bolívar, E (NQS Central), 3.31)  [hecho de la base]
+• transitable(Simón Bolívar, Campín, E (NQS Central), 2.05)  [deducido por R8: una conexión es transitable si ninguno de sus extremos está cerrado]
+   • conexion(Simón Bolívar, Campín, E (NQS Central), 2.05)  [deducido por R1: un tramo de troncal conecta A con B]
+      • tramo(Simón Bolívar, Campín, E (NQS Central), 2.05)  [hecho de la base]
+• transferencia(NQS Calle 75, C (Suba), E (NQS Central))  [deducido por R6: la estación es servida por ambas troncales]
+[código de salida: 0]

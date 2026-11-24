@@ -1,0 +1,34 @@
+$ python main.py -o "Héroes" -d "Calle 72" --reglas
+=== Base de reglas ===
+R1: tramo(?a, ?b, ?t, ?m) → conexion(?a, ?b, ?t, ?m)
+    (un tramo de troncal conecta A con B)
+R2: tramo(?a, ?b, ?t, ?m) → conexion(?b, ?a, ?t, ?m)
+    (los tramos son bidireccionales (simetría))
+R3: enlace_peatonal(?a, ?b, ?m) → conexion(?a, ?b, Caminata, ?m)
+    (un enlace peatonal conecta A con B a pie)
+R4: enlace_peatonal(?a, ?b, ?m) → conexion(?b, ?a, Caminata, ?m)
+    (los enlaces peatonales son bidireccionales)
+R5: conexion(?a, ?b, ?t, ?m) ∧ distinto(?t, Caminata) → sirve(?t, ?a)
+    (si una troncal sale de una estación, la troncal sirve esa estación)
+R6: sirve(?t1, ?x) ∧ sirve(?t2, ?x) ∧ distinto(?t1, ?t2) → transferencia(?x, ?t1, ?t2)
+    (una estación servida por dos troncales permite transbordo)
+R7: congestionada(?x) ∧ parametro(demora_congestion, ?d) → demora(?x, ?d)
+    (una estación congestionada añade demora)
+R8: conexion(?a, ?b, ?t, ?m) ∧ ¬cerrada(?a) ∧ ¬cerrada(?b) → transitable(?a, ?b, ?t, ?m)
+    (una conexión es transitable si ninguno de sus extremos está cerrado)
+
+Base de conocimiento: 146 hechos iniciales, 8 reglas, 378 hechos deducidos por encadenamiento hacia adelante.
+  Estrato 0, ciclo 1: 136 hechos nuevos
+  Estrato 0, ciclo 2: 78 hechos nuevos
+  Estrato 0, ciclo 3: 28 hechos nuevos
+  Estrato 0, ciclo 4: 0 hechos nuevos
+  Estrato 1, ciclo 1: 136 hechos nuevos
+  Estrato 1, ciclo 2: 0 hechos nuevos
+Consulta: Héroes -> Calle 72
+
+=== A* ===
+Recorrido: Héroes -> Calle 76 -> Calle 72
+Indicaciones:
+  1. Tome la troncal A (Caracas) en Héroes y baje en Calle 72 (2 estaciones).
+Tiempo estimado: 4.3 min | Estaciones recorridas: 2 | Transbordos: 0
+Nodos expandidos: 2 | Nodos generados: 6 | Tiempo de cómputo: 0.04 ms

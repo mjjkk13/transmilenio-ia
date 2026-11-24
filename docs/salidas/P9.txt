@@ -1,0 +1,17 @@
+$ python main.py -o "portal americas" -d "AV JIMENEZ" --transbordo 0
+Base de conocimiento: 146 hechos iniciales, 8 reglas, 378 hechos deducidos por encadenamiento hacia adelante.
+  Estrato 0, ciclo 1: 136 hechos nuevos
+  Estrato 0, ciclo 2: 78 hechos nuevos
+  Estrato 0, ciclo 3: 28 hechos nuevos
+  Estrato 0, ciclo 4: 0 hechos nuevos
+  Estrato 1, ciclo 1: 136 hechos nuevos
+  Estrato 1, ciclo 2: 0 hechos nuevos
+Consulta: Portal Américas -> Av. Jiménez
+
+=== A* ===
+Recorrido: Portal Américas -> Patio Bonito -> Banderas -> Marsella -> Puente Aranda -> Ricaurte -> De La Sabana -> Av. Jiménez
+Indicaciones:
+  1. Tome la troncal F (Américas) en Portal Américas y baje en Av. Jiménez (7 estaciones).
+Tiempo estimado: 38.0 min | Estaciones recorridas: 7 | Transbordos: 0
+Nodos expandidos: 8 | Nodos generados: 11 | Tiempo de cómputo: 0.04 ms
+[código de salida: 0]

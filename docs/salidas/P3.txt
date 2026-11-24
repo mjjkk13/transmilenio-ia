@@ -1,0 +1,53 @@
+$ python main.py -o "Portal 80" -d "Portal Usme" --comparar
+Base de conocimiento: 146 hechos iniciales, 8 reglas, 378 hechos deducidos por encadenamiento hacia adelante.
+  Estrato 0, ciclo 1: 136 hechos nuevos
+  Estrato 0, ciclo 2: 78 hechos nuevos
+  Estrato 0, ciclo 3: 28 hechos nuevos
+  Estrato 0, ciclo 4: 0 hechos nuevos
+  Estrato 1, ciclo 1: 136 hechos nuevos
+  Estrato 1, ciclo 2: 0 hechos nuevos
+Consulta: Portal 80 -> Portal Usme
+
+=== A* ===
+Recorrido: Portal 80 -> Av. Cali -> Minuto de Dios -> Av. 68 -> Polo -> Héroes -> Calle 76 -> Calle 72 -> Calle 57 -> Calle 45 -> Calle 26 -> Calle 19 -> Av. Jiménez -> Tercer Milenio -> Hospital -> Restrepo -> Olaya -> Quiroga -> Calle 40 Sur -> Santa Lucía -> Molinos -> Portal Usme
+Indicaciones:
+  1. Tome la troncal D (Calle 80) en Portal 80 y baje en Héroes (5 estaciones).
+  2. Haga transbordo y tome la troncal A (Caracas) en Héroes y baje en Tercer Milenio (8 estaciones).
+  3. Haga transbordo y tome la troncal H (Caracas Sur) en Tercer Milenio y baje en Portal Usme (8 estaciones).
+Tiempo estimado: 88.2 min | Estaciones recorridas: 21 | Transbordos: 2
+Nodos expandidos: 37 | Nodos generados: 46 | Tiempo de cómputo: 0.09 ms
+
+=== Costo uniforme (Dijkstra) ===
+Recorrido: Portal 80 -> Av. Cali -> Minuto de Dios -> Av. 68 -> Polo -> Héroes -> Calle 76 -> Calle 72 -> Calle 57 -> Calle 45 -> Calle 26 -> Calle 19 -> Av. Jiménez -> Tercer Milenio -> Hospital -> Restrepo -> Olaya -> Quiroga -> Calle 40 Sur -> Santa Lucía -> Molinos -> Portal Usme
+Indicaciones:
+  1. Tome la troncal D (Calle 80) en Portal 80 y baje en Héroes (5 estaciones).
+  2. Haga transbordo y tome la troncal A (Caracas) en Héroes y baje en Tercer Milenio (8 estaciones).
+  3. Haga transbordo y tome la troncal H (Caracas Sur) en Tercer Milenio y baje en Portal Usme (8 estaciones).
+Tiempo estimado: 88.2 min | Estaciones recorridas: 21 | Transbordos: 2
+Nodos expandidos: 67 | Nodos generados: 73 | Tiempo de cómputo: 0.07 ms
+
+=== Voraz (primero el mejor) ===
+Recorrido: Portal 80 -> Av. Cali -> Minuto de Dios -> Av. 68 -> Polo -> Héroes -> Calle 76 -> Calle 72 -> Calle 57 -> Calle 45 -> Calle 26 -> Calle 19 -> Av. Jiménez -> Tercer Milenio -> Hospital -> Restrepo -> Olaya -> Quiroga -> Calle 40 Sur -> Santa Lucía -> Molinos -> Portal Usme
+Indicaciones:
+  1. Tome la troncal D (Calle 80) en Portal 80 y baje en Héroes (5 estaciones).
+  2. Haga transbordo y tome la troncal A (Caracas) en Héroes y baje en Tercer Milenio (8 estaciones).
+  3. Haga transbordo y tome la troncal H (Caracas Sur) en Tercer Milenio y baje en Portal Usme (8 estaciones).
+Tiempo estimado: 88.2 min | Estaciones recorridas: 21 | Transbordos: 2
+Nodos expandidos: 21 | Nodos generados: 30 | Tiempo de cómputo: 0.04 ms
+
+=== Amplitud (BFS) ===
+Recorrido: Portal 80 -> Av. Cali -> Minuto de Dios -> Av. 68 -> Polo -> Héroes -> Calle 76 -> Calle 72 -> Calle 57 -> Calle 45 -> Calle 26 -> Calle 19 -> Av. Jiménez -> Tercer Milenio -> Hospital -> Restrepo -> Olaya -> Quiroga -> Calle 40 Sur -> Santa Lucía -> Molinos -> Portal Usme
+Indicaciones:
+  1. Tome la troncal D (Calle 80) en Portal 80 y baje en Héroes (5 estaciones).
+  2. Haga transbordo y tome la troncal A (Caracas) en Héroes y baje en Tercer Milenio (8 estaciones).
+  3. Haga transbordo y tome la troncal H (Caracas Sur) en Tercer Milenio y baje en Portal Usme (8 estaciones).
+Tiempo estimado: 88.2 min | Estaciones recorridas: 21 | Transbordos: 2
+Nodos expandidos: 62 | Nodos generados: 64 | Tiempo de cómputo: 0.04 ms
+
+=== Resumen comparativo ===
+Algoritmo                       Min  Est.  Transb.  Expand.
+A*                             88.2    21        2       37
+Costo uniforme (Dijkstra)      88.2    21        2       67
+Voraz (primero el mejor)       88.2    21        2       21
+Amplitud (BFS)                 88.2    21        2       62
+[código de salida: 0]

@@ -1,0 +1,19 @@
+$ python main.py -o "Portal Eldorado" -d "Tercer Milenio"
+Base de conocimiento: 146 hechos iniciales, 8 reglas, 378 hechos deducidos por encadenamiento hacia adelante.
+  Estrato 0, ciclo 1: 136 hechos nuevos
+  Estrato 0, ciclo 2: 78 hechos nuevos
+  Estrato 0, ciclo 3: 28 hechos nuevos
+  Estrato 0, ciclo 4: 0 hechos nuevos
+  Estrato 1, ciclo 1: 136 hechos nuevos
+  Estrato 1, ciclo 2: 0 hechos nuevos
+Consulta: Portal Eldorado -> Tercer Milenio
+
+=== A* ===
+Recorrido: Portal Eldorado -> Normandía -> El Tiempo -> CAN -> Gobernación -> Av. El Dorado -> Centro Memoria -> Calle 26 -> Calle 19 -> Av. Jiménez -> Tercer Milenio
+Indicaciones:
+  1. Tome la troncal K (Calle 26) en Portal Eldorado y baje en Centro Memoria (6 estaciones).
+  2. Camine desde Centro Memoria hasta Calle 26.
+  3. Haga transbordo y tome la troncal A (Caracas) en Calle 26 y baje en Tercer Milenio (3 estaciones).
+Tiempo estimado: 46.6 min | Estaciones recorridas: 10 | Transbordos: 1
+Nodos expandidos: 25 | Nodos generados: 35 | Tiempo de cómputo: 0.07 ms
+[código de salida: 0]

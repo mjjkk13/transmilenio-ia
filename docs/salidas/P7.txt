@@ -1,0 +1,3 @@
+$ python main.py -o "Portal Nort" -d "Calle 100"
+Error: Estación desconocida: 'Portal Nort'. ¿Quiso decir: Portal Norte, Portal Sur, Portal 80?
+[código de salida: 1]

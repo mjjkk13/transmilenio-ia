@@ -1,0 +1,56 @@
+$ python main.py -o "Portal Norte" -d "Portal Américas" --comparar
+Base de conocimiento: 146 hechos iniciales, 8 reglas, 378 hechos deducidos por encadenamiento hacia adelante.
+  Estrato 0, ciclo 1: 136 hechos nuevos
+  Estrato 0, ciclo 2: 78 hechos nuevos
+  Estrato 0, ciclo 3: 28 hechos nuevos
+  Estrato 0, ciclo 4: 0 hechos nuevos
+  Estrato 1, ciclo 1: 136 hechos nuevos
+  Estrato 1, ciclo 2: 0 hechos nuevos
+Consulta: Portal Norte -> Portal Américas
+
+=== A* ===
+Recorrido: Portal Norte -> Toberín -> Calle 146 -> Alcalá -> Calle 127 -> Calle 100 -> Calle 85 -> Héroes -> Calle 76 -> Calle 72 -> Calle 57 -> Calle 45 -> Calle 26 -> Calle 19 -> Av. Jiménez -> De La Sabana -> Ricaurte -> Puente Aranda -> Marsella -> Banderas -> Patio Bonito -> Portal Américas
+Indicaciones:
+  1. Tome la troncal B (Autonorte) en Portal Norte y baje en Héroes (7 estaciones).
+  2. Haga transbordo y tome la troncal A (Caracas) en Héroes y baje en Av. Jiménez (7 estaciones).
+  3. Haga transbordo y tome la troncal F (Américas) en Av. Jiménez y baje en Portal Américas (7 estaciones).
+Tiempo estimado: 100.8 min | Estaciones recorridas: 21 | Transbordos: 2
+Nodos expandidos: 51 | Nodos generados: 59 | Tiempo de cómputo: 0.11 ms
+
+=== Costo uniforme (Dijkstra) ===
+Recorrido: Portal Norte -> Toberín -> Calle 146 -> Alcalá -> Calle 127 -> Calle 100 -> Calle 85 -> Héroes -> Calle 76 -> Calle 72 -> Calle 57 -> Calle 45 -> Calle 26 -> Calle 19 -> Av. Jiménez -> De La Sabana -> Ricaurte -> Puente Aranda -> Marsella -> Banderas -> Patio Bonito -> Portal Américas
+Indicaciones:
+  1. Tome la troncal B (Autonorte) en Portal Norte y baje en Héroes (7 estaciones).
+  2. Haga transbordo y tome la troncal A (Caracas) en Héroes y baje en Av. Jiménez (7 estaciones).
+  3. Haga transbordo y tome la troncal F (Américas) en Av. Jiménez y baje en Portal Américas (7 estaciones).
+Tiempo estimado: 100.8 min | Estaciones recorridas: 21 | Transbordos: 2
+Nodos expandidos: 74 | Nodos generados: 78 | Tiempo de cómputo: 0.08 ms
+
+=== Voraz (primero el mejor) ===
+Recorrido: Portal Norte -> Toberín -> Calle 146 -> Alcalá -> Calle 127 -> Calle 100 -> Calle 85 -> Héroes -> Calle 76 -> Calle 72 -> Calle 57 -> Calle 45 -> Calle 26 -> Centro Memoria -> Av. El Dorado -> CAD -> Paloquemao -> Ricaurte -> Puente Aranda -> Marsella -> Banderas -> Patio Bonito -> Portal Américas
+Indicaciones:
+  1. Tome la troncal B (Autonorte) en Portal Norte y baje en Héroes (7 estaciones).
+  2. Haga transbordo y tome la troncal A (Caracas) en Héroes y baje en Calle 26 (5 estaciones).
+  3. Camine desde Calle 26 hasta Centro Memoria.
+  4. Haga transbordo y tome la troncal K (Calle 26) en Centro Memoria y baje en Av. El Dorado (1 estación).
+  5. Haga transbordo y tome la troncal E (NQS Central) en Av. El Dorado y baje en Ricaurte (3 estaciones).
+  6. Haga transbordo y tome la troncal F (Américas) en Ricaurte y baje en Portal Américas (5 estaciones).
+Tiempo estimado: 116.4 min | Estaciones recorridas: 22 | Transbordos: 4
+Nodos expandidos: 32 | Nodos generados: 45 | Tiempo de cómputo: 0.06 ms
+
+=== Amplitud (BFS) ===
+Recorrido: Portal Norte -> Toberín -> Calle 146 -> Alcalá -> Calle 127 -> Calle 100 -> Calle 85 -> Héroes -> Calle 76 -> Calle 72 -> Calle 57 -> Calle 45 -> Calle 26 -> Calle 19 -> Av. Jiménez -> De La Sabana -> Ricaurte -> Puente Aranda -> Marsella -> Banderas -> Patio Bonito -> Portal Américas
+Indicaciones:
+  1. Tome la troncal B (Autonorte) en Portal Norte y baje en Héroes (7 estaciones).
+  2. Haga transbordo y tome la troncal A (Caracas) en Héroes y baje en Av. Jiménez (7 estaciones).
+  3. Haga transbordo y tome la troncal F (Américas) en Av. Jiménez y baje en Portal Américas (7 estaciones).
+Tiempo estimado: 100.8 min | Estaciones recorridas: 21 | Transbordos: 2
+Nodos expandidos: 55 | Nodos generados: 59 | Tiempo de cómputo: 0.04 ms
+
+=== Resumen comparativo ===
+Algoritmo                       Min  Est.  Transb.  Expand.
+A*                            100.8    21        2       51
+Costo uniforme (Dijkstra)     100.8    21        2       74
+Voraz (primero el mejor)      116.4    22        4       32
+Amplitud (BFS)                100.8    21        2       55
+[código de salida: 0]

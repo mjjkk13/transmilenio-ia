@@ -1,0 +1,15 @@
+$ python main.py -o "Portal Norte" -d "Calle 100" --cerrar "Toberín"
+Base de conocimiento: 147 hechos iniciales, 8 reglas, 374 hechos deducidos por encadenamiento hacia adelante.
+  Estrato 0, ciclo 1: 136 hechos nuevos
+  Estrato 0, ciclo 2: 78 hechos nuevos
+  Estrato 0, ciclo 3: 28 hechos nuevos
+  Estrato 0, ciclo 4: 0 hechos nuevos
+  Estrato 1, ciclo 1: 132 hechos nuevos
+  Estrato 1, ciclo 2: 0 hechos nuevos
+Estaciones cerradas: Toberín
+Consulta: Portal Norte -> Calle 100
+
+=== A* ===
+No se encontró una ruta transitable.
+Nodos expandidos: 1
+[código de salida: 2]

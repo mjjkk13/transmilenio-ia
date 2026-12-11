@@ -1,0 +1,127 @@
+{
+  "n_total": 33768,
+  "n_entrenamiento": 27014,
+  "n_prueba": 6754,
+  "distribucion_clases": {
+    "bajo": 25559,
+    "medio": 6498,
+    "alto": 1711
+  },
+  "mejor_max_depth": null,
+  "f1_macro_cv_mejor": 0.7869,
+  "comparacion": [
+    {
+      "modelo": "Línea base (clase más frecuente)",
+      "exactitud": 0.7569,
+      "f1_macro": 0.2872,
+      "recall_alto": 0.0
+    },
+    {
+      "modelo": "Regresión logística",
+      "exactitud": 0.6593,
+      "f1_macro": 0.5395,
+      "recall_alto": 0.7076
+    },
+    {
+      "modelo": "Árbol de decisión (prof. 21)",
+      "exactitud": 0.8737,
+      "f1_macro": 0.7964,
+      "recall_alto": 0.924
+    },
+    {
+      "modelo": "Árbol de decisión legible (prof. 3)",
+      "exactitud": 0.5845,
+      "f1_macro": 0.5357,
+      "recall_alto": 0.5877
+    },
+    {
+      "modelo": "Bosque aleatorio (200 árboles)",
+      "exactitud": 0.8894,
+      "f1_macro": 0.8243,
+      "recall_alto": 0.9006
+    }
+  ],
+  "matriz_confusion": {
+    "etiquetas": [
+      "bajo",
+      "medio",
+      "alto"
+    ],
+    "valores": [
+      [
+        4535,
+        550,
+        27
+      ],
+      [
+        80,
+        1050,
+        170
+      ],
+      [
+        0,
+        26,
+        316
+      ]
+    ]
+  },
+  "importancia_top10": {
+    "capacidad_pax_hora": 0.3258,
+    "hora": 0.2589,
+    "tipo_dia_habil": 0.1556,
+    "lluvia": 0.0353,
+    "uso_suelo_residencial": 0.0274,
+    "zona_norte": 0.0252,
+    "troncal_principal_K": 0.0203,
+    "troncal_principal_C": 0.0167,
+    "uso_suelo_empresarial": 0.0142,
+    "evento": 0.0133
+  },
+  "curva_profundidad": [
+    {
+      "max_depth": "2",
+      "f1_cv_entrenamiento": 0.4674,
+      "f1_cv_validacion": 0.4675
+    },
+    {
+      "max_depth": "3",
+      "f1_cv_entrenamiento": 0.5322,
+      "f1_cv_validacion": 0.5321
+    },
+    {
+      "max_depth": "4",
+      "f1_cv_entrenamiento": 0.4821,
+      "f1_cv_validacion": 0.4817
+    },
+    {
+      "max_depth": "5",
+      "f1_cv_entrenamiento": 0.5714,
+      "f1_cv_validacion": 0.5683
+    },
+    {
+      "max_depth": "6",
+      "f1_cv_entrenamiento": 0.5879,
+      "f1_cv_validacion": 0.5848
+    },
+    {
+      "max_depth": "8",
+      "f1_cv_entrenamiento": 0.6795,
+      "f1_cv_validacion": 0.6749
+    },
+    {
+      "max_depth": "10",
+      "f1_cv_entrenamiento": 0.7336,
+      "f1_cv_validacion": 0.727
+    },
+    {
+      "max_depth": "12",
+      "f1_cv_entrenamiento": 0.7689,
+      "f1_cv_validacion": 0.7565
+    },
+    {
+      "max_depth": "None",
+      "f1_cv_entrenamiento": 0.8028,
+      "f1_cv_validacion": 0.7869
+    }
+  ]
+}

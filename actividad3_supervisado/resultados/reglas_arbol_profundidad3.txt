@@ -1,0 +1,22 @@
+|--- tipo_dia_habil <= 0.50
+|   |--- capacidad_pax_hora <= 7470.00
+|   |   |--- evento <= 0.50
+|   |   |   |--- class: bajo
+|   |   |--- evento >  0.50
+|   |   |   |--- class: alto
+|   |--- capacidad_pax_hora >  7470.00
+|   |   |--- tipo_dia_sabado <= 0.50
+|   |   |   |--- class: bajo
+|   |   |--- tipo_dia_sabado >  0.50
+|   |   |   |--- class: medio
+|--- tipo_dia_habil >  0.50
+|   |--- capacidad_pax_hora <= 7470.00
+|   |   |--- hora <= 19.50
+|   |   |   |--- class: medio
+|   |   |--- hora >  19.50
+|   |   |   |--- class: bajo
+|   |--- capacidad_pax_hora >  7470.00
+|   |   |--- hora <= 20.50
+|   |   |   |--- class: alto
+|   |   |--- hora >  20.50
+|   |   |   |--- class: medio

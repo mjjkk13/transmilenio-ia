@@ -1,0 +1,175 @@
+{
+  "n_estaciones": 67,
+  "n_caracteristicas": 37,
+  "exploracion_k": [
+    {
+      "k": 2,
+      "inercia": 873.88,
+      "silueta": 0.5674
+    },
+    {
+      "k": 3,
+      "inercia": 421.48,
+      "silueta": 0.6055
+    },
+    {
+      "k": 4,
+      "inercia": 312.48,
+      "silueta": 0.5911
+    },
+    {
+      "k": 5,
+      "inercia": 234.84,
+      "silueta": 0.4633
+    },
+    {
+      "k": 6,
+      "inercia": 200.67,
+      "silueta": 0.4864
+    },
+    {
+      "k": 7,
+      "inercia": 167.98,
+      "silueta": 0.4816
+    },
+    {
+      "k": 8,
+      "inercia": 147.41,
+      "silueta": 0.4688
+    }
+  ],
+  "k_elegido": 3,
+  "silueta_kmeans": 0.6055,
+  "silueta_jerarquico": 0.6055,
+  "ari_kmeans_vs_jerarquico": 1.0,
+  "ari_kmeans_vs_uso_suelo": 0.876,
+  "varianza_explicada_pca2": [
+    0.7164,
+    0.2145
+  ],
+  "grupos": [
+    {
+      "grupo": 0,
+      "nombre": "Destino mixto (comercio y estudio)",
+      "n_estaciones": 24,
+      "pico_entradas": "17:00",
+      "pico_salidas": "7:00",
+      "entradas_dia_promedio": 18410,
+      "portales": 0,
+      "silueta_media": 0.4997,
+      "estaciones": [
+        "Héroes",
+        "Calle 57",
+        "Calle 45",
+        "Tercer Milenio",
+        "Hospital",
+        "Restrepo",
+        "De La Sabana",
+        "Ricaurte",
+        "Puente Aranda",
+        "NQS Calle 75",
+        "Av. Chile",
+        "Simón Bolívar",
+        "Campín",
+        "U. Nacional",
+        "Av. El Dorado",
+        "Paloquemao",
+        "Comuneros",
+        "Santa Isabel",
+        "Rionegro",
+        "San Martín",
+        "Av. 68",
+        "Polo",
+        "Universidades",
+        "Las Aguas"
+      ]
+    },
+    {
+      "grupo": 1,
+      "nombre": "Origen residencial",
+      "n_estaciones": 28,
+      "pico_entradas": "6:00",
+      "pico_salidas": "19:00",
+      "entradas_dia_promedio": 27409,
+      "portales": 8,
+      "silueta_media": 0.6703,
+      "estaciones": [
+        "Portal Norte",
+        "Toberín",
+        "Calle 146",
+        "Alcalá",
+        "Olaya",
+        "Quiroga",
+        "Calle 40 Sur",
+        "Santa Lucía",
+        "Molinos",
+        "Portal Usme",
+        "Portal Tunal",
+        "Marsella",
+        "Banderas",
+        "Patio Bonito",
+        "Portal Américas",
+        "NQS Calle 38A Sur",
+        "Alquería",
+        "Venecia",
+        "Portal Sur",
+        "Portal Suba",
+        "21 Ángeles",
+        "Suba Av. Boyacá",
+        "Niza Calle 127",
+        "Portal 80",
+        "Av. Cali",
+        "Minuto de Dios",
+        "Portal Eldorado",
+        "Normandía"
+      ]
+    },
+    {
+      "grupo": 2,
+      "nombre": "Destino laboral (oficinas)",
+      "n_estaciones": 15,
+      "pico_entradas": "18:00",
+      "pico_salidas": "7:00",
+      "entradas_dia_promedio": 14327,
+      "portales": 0,
+      "silueta_media": 0.6539,
+      "estaciones": [
+        "Calle 127",
+        "Calle 100",
+        "Calle 85",
+        "Calle 76",
+        "Calle 72",
+        "Calle 26",
+        "Calle 19",
+        "Av. Jiménez",
+        "CAD",
+        "Suba Calle 100",
+        "El Tiempo",
+        "CAN",
+        "Gobernación",
+        "Centro Memoria",
+        "Museo del Oro"
+      ]
+    }
+  ],
+  "tabla_grupo_vs_uso_suelo": {
+    "Destino laboral (oficinas)": {
+      "comercial": 0,
+      "empresarial": 15,
+      "residencial": 0,
+      "universitario": 0
+    },
+    "Destino mixto (comercio y estudio)": {
+      "comercial": 17,
+      "empresarial": 0,
+      "residencial": 0,
+      "universitario": 7
+    },
+    "Origen residencial": {
+      "comercial": 0,
+      "empresarial": 0,
+      "residencial": 28,
+      "universitario": 0
+    }
+  }
+}

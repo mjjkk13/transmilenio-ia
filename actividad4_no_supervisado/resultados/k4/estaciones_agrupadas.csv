@@ -1,0 +1,68 @@
+estacion,troncal_principal,tipo_estacion,uso_suelo,grupo_kmeans,grupo_jerarquico,tipo_aprendido,silueta_individual
+Portal Norte,B,portal,residencial,0,0,Origen residencial,0.6838
+Toberín,B,sencilla,residencial,0,0,Origen residencial,0.6963
+Calle 146,B,sencilla,residencial,0,0,Origen residencial,0.6118
+Alcalá,B,sencilla,residencial,0,0,Origen residencial,0.6218
+Calle 127,B,sencilla,empresarial,2,2,Destino laboral (oficinas),0.6934
+Calle 100,B,sencilla,empresarial,2,2,Destino laboral (oficinas),0.6304
+Calle 85,B,sencilla,empresarial,2,2,Destino laboral (oficinas),0.4871
+Héroes,A,intercambio,comercial,3,1,Comercial / uso mixto,0.5732
+Calle 76,A,sencilla,empresarial,2,2,Destino laboral (oficinas),0.6794
+Calle 72,A,sencilla,empresarial,2,2,Destino laboral (oficinas),0.6886
+Calle 57,A,sencilla,universitario,1,3,Destino de estudio (universidades),0.5943
+Calle 45,A,sencilla,universitario,1,3,Destino de estudio (universidades),0.5833
+Calle 26,A,sencilla,empresarial,2,2,Destino laboral (oficinas),0.203
+Calle 19,A,sencilla,empresarial,2,2,Destino laboral (oficinas),0.5936
+Av. Jiménez,A,intercambio,empresarial,2,2,Destino laboral (oficinas),0.4804
+Tercer Milenio,A,intercambio,comercial,3,1,Comercial / uso mixto,0.572
+Hospital,H,sencilla,comercial,3,1,Comercial / uso mixto,0.5218
+Restrepo,H,sencilla,comercial,3,1,Comercial / uso mixto,0.4973
+Olaya,H,sencilla,residencial,0,0,Origen residencial,0.6718
+Quiroga,H,sencilla,residencial,0,0,Origen residencial,0.5802
+Calle 40 Sur,H,sencilla,residencial,0,0,Origen residencial,0.7231
+Santa Lucía,H,sencilla,residencial,0,0,Origen residencial,0.7305
+Molinos,H,sencilla,residencial,0,0,Origen residencial,0.7149
+Portal Usme,H,portal,residencial,0,0,Origen residencial,0.6867
+Portal Tunal,H,portal,residencial,0,0,Origen residencial,0.7008
+De La Sabana,F,sencilla,comercial,3,1,Comercial / uso mixto,0.3505
+Ricaurte,E,intercambio,comercial,3,1,Comercial / uso mixto,0.5812
+Puente Aranda,F,sencilla,comercial,3,1,Comercial / uso mixto,0.5969
+Marsella,F,sencilla,residencial,0,0,Origen residencial,0.5381
+Banderas,F,sencilla,residencial,0,0,Origen residencial,0.6928
+Patio Bonito,F,sencilla,residencial,0,0,Origen residencial,0.5178
+Portal Américas,F,portal,residencial,0,0,Origen residencial,0.7222
+NQS Calle 75,C,intercambio,comercial,3,1,Comercial / uso mixto,0.4385
+Av. Chile,E,sencilla,comercial,3,1,Comercial / uso mixto,0.4065
+Simón Bolívar,E,sencilla,comercial,3,1,Comercial / uso mixto,0.5485
+Campín,E,sencilla,universitario,1,3,Destino de estudio (universidades),0.3391
+U. Nacional,E,sencilla,universitario,1,3,Destino de estudio (universidades),0.4571
+Av. El Dorado,E,intercambio,comercial,3,1,Comercial / uso mixto,0.6196
+CAD,E,sencilla,empresarial,2,2,Destino laboral (oficinas),0.6522
+Paloquemao,E,sencilla,comercial,3,1,Comercial / uso mixto,0.3851
+Comuneros,G,sencilla,comercial,3,1,Comercial / uso mixto,0.4547
+Santa Isabel,G,sencilla,comercial,3,1,Comercial / uso mixto,0.5836
+NQS Calle 38A Sur,G,sencilla,residencial,0,0,Origen residencial,0.6573
+Alquería,G,sencilla,residencial,0,0,Origen residencial,0.701
+Venecia,G,sencilla,residencial,0,0,Origen residencial,0.5369
+Portal Sur,G,portal,residencial,0,0,Origen residencial,0.6955
+Portal Suba,C,portal,residencial,0,0,Origen residencial,0.6798
+21 Ángeles,C,sencilla,residencial,0,0,Origen residencial,0.6225
+Suba Av. Boyacá,C,sencilla,residencial,0,0,Origen residencial,0.7297
+Niza Calle 127,C,sencilla,residencial,0,0,Origen residencial,0.692
+Suba Calle 100,C,sencilla,empresarial,2,2,Destino laboral (oficinas),0.688
+Rionegro,C,sencilla,comercial,3,1,Comercial / uso mixto,0.4922
+San Martín,C,sencilla,comercial,3,1,Comercial / uso mixto,0.5872
+Portal 80,D,portal,residencial,0,0,Origen residencial,0.6653
+Av. Cali,D,sencilla,residencial,0,0,Origen residencial,0.6341
+Minuto de Dios,D,sencilla,residencial,0,0,Origen residencial,0.7075
+Av. 68,D,sencilla,universitario,1,3,Destino de estudio (universidades),0.5597
+Polo,D,sencilla,comercial,3,1,Comercial / uso mixto,0.4629
+Portal Eldorado,K,portal,residencial,0,0,Origen residencial,0.6127
+Normandía,K,sencilla,residencial,0,0,Origen residencial,0.693
+El Tiempo,K,sencilla,empresarial,2,2,Destino laboral (oficinas),0.6827
+CAN,K,sencilla,empresarial,2,2,Destino laboral (oficinas),0.5519
+Gobernación,K,sencilla,empresarial,2,2,Destino laboral (oficinas),0.6872
+Centro Memoria,K,sencilla,empresarial,2,2,Destino laboral (oficinas),0.4871
+Universidades,J,intercambio,universitario,1,3,Destino de estudio (universidades),0.548
+Las Aguas,J,sencilla,universitario,1,3,Destino de estudio (universidades),0.4315
+Museo del Oro,J,sencilla,empresarial,2,2,Destino laboral (oficinas),0.6917

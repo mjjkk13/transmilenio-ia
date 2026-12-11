@@ -1,0 +1,68 @@
+estacion,troncal_principal,n_troncales,tipo_estacion,es_portal,zona,uso_suelo,latitud,longitud,capacidad_pax_hora
+Portal Norte,B,1,portal,1,norte,residencial,4.7546,-74.0462,8130
+Toberín,B,1,sencilla,0,norte,residencial,4.7465,-74.048,3650
+Calle 146,B,1,sencilla,0,norte,residencial,4.7275,-74.0465,3470
+Alcalá,B,1,sencilla,0,norte,residencial,4.721,-74.0495,3360
+Calle 127,B,1,sencilla,0,norte,empresarial,4.7045,-74.053,3350
+Calle 100,B,1,sencilla,0,norte,empresarial,4.6866,-74.0565,3810
+Calle 85,B,1,sencilla,0,norte,empresarial,4.672,-74.058,3930
+Héroes,A,3,intercambio,0,norte,comercial,4.6667,-74.0597,5870
+Calle 76,A,1,sencilla,0,norte,empresarial,4.662,-74.061,3660
+Calle 72,A,1,sencilla,0,centro,empresarial,4.6566,-74.0631,3290
+Calle 57,A,1,sencilla,0,centro,universitario,4.644,-74.0648,3990
+Calle 45,A,1,sencilla,0,centro,universitario,4.633,-74.0668,3940
+Calle 26,A,1,sencilla,0,centro,empresarial,4.617,-74.0733,3640
+Calle 19,A,1,sencilla,0,centro,empresarial,4.61,-74.0757,3770
+Av. Jiménez,A,3,intercambio,0,centro,empresarial,4.604,-74.0778,6530
+Tercer Milenio,A,2,intercambio,0,centro,comercial,4.5975,-74.0815,7140
+Hospital,H,1,sencilla,0,sur,comercial,4.5905,-74.087,3450
+Restrepo,H,1,sencilla,0,sur,comercial,4.5845,-74.098,3330
+Olaya,H,1,sencilla,0,sur,residencial,4.5785,-74.104,3270
+Quiroga,H,1,sencilla,0,sur,residencial,4.5715,-74.111,3210
+Calle 40 Sur,H,1,sencilla,0,sur,residencial,4.566,-74.115,3530
+Santa Lucía,H,1,sencilla,0,sur,residencial,4.5595,-74.121,3430
+Molinos,H,1,sencilla,0,sur,residencial,4.5475,-74.122,3670
+Portal Usme,H,1,portal,1,sur,residencial,4.531,-74.118,7680
+Portal Tunal,H,1,portal,1,sur,residencial,4.5765,-74.131,8860
+De La Sabana,F,1,sencilla,0,centro,comercial,4.606,-74.085,3360
+Ricaurte,E,3,intercambio,0,centro,comercial,4.612,-74.095,5910
+Puente Aranda,F,1,sencilla,0,occidente,comercial,4.623,-74.112,3600
+Marsella,F,1,sencilla,0,occidente,residencial,4.626,-74.133,3430
+Banderas,F,1,sencilla,0,occidente,residencial,4.6315,-74.146,3290
+Patio Bonito,F,1,sencilla,0,occidente,residencial,4.638,-74.17,3190
+Portal Américas,F,1,portal,1,occidente,residencial,4.629,-74.179,10010
+NQS Calle 75,C,2,intercambio,0,norte,comercial,4.668,-74.0765,7080
+Av. Chile,E,1,sencilla,0,norte,comercial,4.66,-74.077,3610
+Simón Bolívar,E,1,sencilla,0,centro,comercial,4.651,-74.0785,3340
+Campín,E,1,sencilla,0,centro,universitario,4.646,-74.079,3970
+U. Nacional,E,1,sencilla,0,centro,universitario,4.6375,-74.082,3570
+Av. El Dorado,E,2,intercambio,0,centro,comercial,4.629,-74.087,6370
+CAD,E,1,sencilla,0,centro,empresarial,4.622,-74.09,3920
+Paloquemao,E,1,sencilla,0,centro,comercial,4.617,-74.092,3310
+Comuneros,G,1,sencilla,0,centro,comercial,4.605,-74.1,3710
+Santa Isabel,G,1,sencilla,0,occidente,comercial,4.5995,-74.105,3300
+NQS Calle 38A Sur,G,1,sencilla,0,sur,residencial,4.595,-74.12,3250
+Alquería,G,1,sencilla,0,sur,residencial,4.594,-74.131,3710
+Venecia,G,1,sencilla,0,sur,residencial,4.59,-74.142,3210
+Portal Sur,G,1,portal,1,sur,residencial,4.594,-74.157,8980
+Portal Suba,C,1,portal,1,norte,residencial,4.7465,-74.096,9220
+21 Ángeles,C,1,sencilla,0,norte,residencial,4.737,-74.0905,3170
+Suba Av. Boyacá,C,1,sencilla,0,norte,residencial,4.723,-74.082,3740
+Niza Calle 127,C,1,sencilla,0,norte,residencial,4.711,-74.073,3550
+Suba Calle 100,C,1,sencilla,0,norte,empresarial,4.6925,-74.07,3630
+Rionegro,C,1,sencilla,0,norte,comercial,4.681,-74.073,3370
+San Martín,C,1,sencilla,0,norte,comercial,4.6745,-74.075,3420
+Portal 80,D,1,portal,1,norte,residencial,4.7105,-74.111,8990
+Av. Cali,D,1,sencilla,0,norte,residencial,4.703,-74.102,3470
+Minuto de Dios,D,1,sencilla,0,norte,residencial,4.694,-74.088,3680
+Av. 68,D,1,sencilla,0,norte,universitario,4.683,-74.075,3580
+Polo,D,1,sencilla,0,norte,comercial,4.672,-74.07,3410
+Portal Eldorado,K,1,portal,1,norte,residencial,4.6825,-74.121,7650
+Normandía,K,1,sencilla,0,norte,residencial,4.668,-74.109,3810
+El Tiempo,K,1,sencilla,0,centro,empresarial,4.652,-74.1,3520
+CAN,K,1,sencilla,0,centro,empresarial,4.642,-74.094,3320
+Gobernación,K,1,sencilla,0,centro,empresarial,4.636,-74.0915,3500
+Centro Memoria,K,1,sencilla,0,centro,empresarial,4.618,-74.077,3070
+Universidades,J,2,intercambio,0,centro,universitario,4.606,-74.0665,7290
+Las Aguas,J,1,sencilla,0,centro,universitario,4.6025,-74.068,4010
+Museo del Oro,J,1,sencilla,0,centro,empresarial,4.6018,-74.0725,3040

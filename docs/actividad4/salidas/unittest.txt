@@ -1,0 +1,20 @@
+test_t06_k_elegido_es_el_de_maxima_silueta (tests.test_actividad4.TestAgrupamiento.test_t06_k_elegido_es_el_de_maxima_silueta) ... ok
+test_t07_inercia_decrece_con_k (tests.test_actividad4.TestAgrupamiento.test_t07_inercia_decrece_con_k) ... ok
+test_t08_todas_las_estaciones_asignadas (tests.test_actividad4.TestAgrupamiento.test_t08_todas_las_estaciones_asignadas) ... ok
+test_t09_silueta_aceptable (tests.test_actividad4.TestAgrupamiento.test_t09_silueta_aceptable) ... ok
+test_t10_kmeans_y_jerarquico_coinciden (tests.test_actividad4.TestAgrupamiento.test_t10_kmeans_y_jerarquico_coinciden) ... ok
+test_t11_portales_en_grupo_residencial (tests.test_actividad4.TestAgrupamiento.test_t11_portales_en_grupo_residencial) ... ok
+test_t12_resultado_reproducible (tests.test_actividad4.TestAgrupamiento.test_t12_resultado_reproducible) ... ok
+test_t13_con_k4_aparecen_oficinas_y_universidades_separadas (tests.test_actividad4.TestAgrupamiento.test_t13_con_k4_aparecen_oficinas_y_universidades_separadas) ... ok
+test_t14_validacion_externa_coherente (tests.test_actividad4.TestAgrupamiento.test_t14_validacion_externa_coherente) ... ok
+test_t15_guarda_archivos_de_resultados (tests.test_actividad4.TestAgrupamiento.test_t15_guarda_archivos_de_resultados) ... ok
+test_t01_una_fila_por_estacion (tests.test_actividad4.TestDatosYCaracteristicas.test_t01_una_fila_por_estacion) ... ok
+test_t02_totales_coinciden_con_columnas_horarias (tests.test_actividad4.TestDatosYCaracteristicas.test_t02_totales_coinciden_con_columnas_horarias) ... ok
+test_t03_proporciones_suman_uno (tests.test_actividad4.TestDatosYCaracteristicas.test_t03_proporciones_suman_uno) ... ok
+test_t04_numero_de_caracteristicas (tests.test_actividad4.TestDatosYCaracteristicas.test_t04_numero_de_caracteristicas) ... ok
+test_t05_no_usa_la_etiqueta_de_uso_del_suelo (tests.test_actividad4.TestDatosYCaracteristicas.test_t05_no_usa_la_etiqueta_de_uso_del_suelo) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.067s
+
+OK

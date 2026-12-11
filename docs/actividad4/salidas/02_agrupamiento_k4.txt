@@ -1,0 +1,36 @@
+Estaciones: 67 | características: 37
+
+Exploración del número de grupos (K-medias):
+ k  inercia  silueta
+ 2   873.88   0.5674
+ 3   421.48   0.6055
+ 4   312.48   0.5911
+ 5   234.84   0.4633
+ 6   200.67   0.4864
+ 7   167.98   0.4816
+ 8   147.41   0.4688
+
+k fijado = 4
+Silueta K-medias = 0.5911 | Silueta jerárquico (Ward) = 0.5911
+ARI K-medias vs jerárquico = 1.0
+
+Grupo 0: Origen residencial  (28 estaciones, pico entradas 6:00, pico salidas 19:00, 27409 entradas/día en promedio)
+   Portal Norte, Toberín, Calle 146, Alcalá, Olaya, Quiroga, Calle 40 Sur, Santa Lucía, Molinos, Portal Usme, Portal Tunal, Marsella, Banderas, Patio Bonito, Portal Américas, NQS Calle 38A Sur, Alquería, Venecia, Portal Sur, Portal Suba, 21 Ángeles, Suba Av. Boyacá, Niza Calle 127, Portal 80, Av. Cali, Minuto de Dios, Portal Eldorado, Normandía
+
+Grupo 1: Destino de estudio (universidades)  (7 estaciones, pico entradas 18:00, pico salidas 7:00, 18387 entradas/día en promedio)
+   Calle 57, Calle 45, Campín, U. Nacional, Av. 68, Universidades, Las Aguas
+
+Grupo 2: Destino laboral (oficinas)  (15 estaciones, pico entradas 18:00, pico salidas 7:00, 14327 entradas/día en promedio)
+   Calle 127, Calle 100, Calle 85, Calle 76, Calle 72, Calle 26, Calle 19, Av. Jiménez, CAD, Suba Calle 100, El Tiempo, CAN, Gobernación, Centro Memoria, Museo del Oro
+
+Grupo 3: Comercial / uso mixto  (17 estaciones, pico entradas 17:00, pico salidas 7:00, 18420 entradas/día en promedio)
+   Héroes, Tercer Milenio, Hospital, Restrepo, De La Sabana, Ricaurte, Puente Aranda, NQS Calle 75, Av. Chile, Simón Bolívar, Av. El Dorado, Paloquemao, Comuneros, Santa Isabel, Rionegro, San Martín, Polo
+
+Validación externa — grupo aprendido vs. uso del suelo (no usado para agrupar):
+uso_suelo                           comercial  empresarial  residencial  universitario
+tipo_aprendido                                                                        
+Comercial / uso mixto                      17            0            0              0
+Destino de estudio (universidades)          0            0            0              7
+Destino laboral (oficinas)                  0           15            0              0
+Origen residencial                          0            0           28              0
+ARI grupos vs uso del suelo = 1.0

@@ -1,0 +1,20 @@
+Escenario: día habil, 17:00, lluvia=sí, evento=no
+Niveles predichos: {'alto': 35, 'medio': 31, 'bajo': 1}
+Estaciones con congestión ALTA (35): 21 Ángeles, Alcalá, Av. Chile, Av. Jiménez, CAN, Calle 19, Calle 26, Calle 45, Calle 57, Calle 76, Centro Memoria, El Tiempo, Gobernación, Hospital, Héroes, Las Aguas, Marsella, NQS Calle 38A Sur, NQS Calle 75, Niza Calle 127, Olaya, Polo, Portal 80, Portal Américas, Portal Eldorado, Portal Norte, Portal Suba, Portal Sur, Portal Tunal, Portal Usme, Puente Aranda, Santa Lucía, Suba Calle 100, Tercer Milenio, Universidades
+
+=== Ruta sin considerar congestión ===
+Portal Suba -> 21 Ángeles -> Suba Av. Boyacá -> Niza Calle 127 -> Suba Calle 100 -> Rionegro -> San Martín -> NQS Calle 75 -> Av. Chile -> Simón Bolívar -> Campín -> U. Nacional -> Av. El Dorado -> Centro Memoria -> Universidades
+  1. Tome la troncal C (Suba) en Portal Suba y baje en NQS Calle 75 (7 estaciones).
+  2. Haga transbordo y tome la troncal E (NQS Central) en NQS Calle 75 y baje en Av. El Dorado (5 estaciones).
+  3. Haga transbordo y tome la troncal K (Calle 26) en Av. El Dorado y baje en Universidades (2 estaciones).
+Tiempo estimado: 63.7 min | Transbordos: 2
+
+=== Ruta con la congestión predicha ===
+Portal Suba -> 21 Ángeles -> Suba Av. Boyacá -> Niza Calle 127 -> Suba Calle 100 -> Rionegro -> San Martín -> NQS Calle 75 -> Av. Chile -> Simón Bolívar -> Campín -> U. Nacional -> Av. El Dorado -> Centro Memoria -> Universidades
+  1. Tome la troncal C (Suba) en Portal Suba y baje en NQS Calle 75 (7 estaciones).
+  2. Haga transbordo y tome la troncal E (NQS Central) en NQS Calle 75 y baje en Av. El Dorado (5 estaciones).
+  3. Haga transbordo y tome la troncal K (Calle 26) en Av. El Dorado y baje en Universidades (2 estaciones).
+Tiempo estimado: 91.7 min | Transbordos: 2
+
+Estaciones congestionadas por las que pasa la ruta elegida (+4 min c/u): 21 Ángeles, Niza Calle 127, Suba Calle 100, NQS Calle 75, Av. Chile, Centro Memoria, Universidades
+Diferencia de tiempo: +28.0 min

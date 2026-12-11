@@ -1,0 +1,22 @@
+test_t01_tamano_esperado (tests.test_actividad3.TestDatos.test_t01_tamano_esperado) ... ok
+test_t02_sin_nulos_ni_duplicados (tests.test_actividad3.TestDatos.test_t02_sin_nulos_ni_duplicados) ... ok
+test_t03_estaciones_iguales_a_la_red_de_la_actividad2 (tests.test_actividad3.TestDatos.test_t03_estaciones_iguales_a_la_red_de_la_actividad2) ... ok
+test_t04_rangos_validos (tests.test_actividad3.TestDatos.test_t04_rangos_validos) ... ok
+test_t05_etiqueta_coherente_con_ocupacion (tests.test_actividad3.TestDatos.test_t05_etiqueta_coherente_con_ocupacion) ... ok
+test_t06_generador_reproducible (tests.test_actividad3.TestDatos.test_t06_generador_reproducible) ... ok
+test_t07_sin_fuga_de_informacion (tests.test_actividad3.TestDatos.test_t07_sin_fuga_de_informacion) ... ok
+test_t14_madrugada_domingo_sin_congestion_alta (tests.test_actividad3.TestIntegracionRutas.test_t14_madrugada_domingo_sin_congestion_alta) ... ok
+test_t15_hora_pico_mas_congestion_que_valle (tests.test_actividad3.TestIntegracionRutas.test_t15_hora_pico_mas_congestion_que_valle) ... ok
+test_t16_congestion_nunca_mejora_la_ruta (tests.test_actividad3.TestIntegracionRutas.test_t16_congestion_nunca_mejora_la_ruta) ... ok
+test_t17_la_ruta_cambia_para_evitar_congestion (tests.test_actividad3.TestIntegracionRutas.test_t17_la_ruta_cambia_para_evitar_congestion) ... ok
+test_t08_particion_80_20 (tests.test_actividad3.TestModelo.test_t08_particion_80_20) ... ok
+test_t09_arbol_supera_linea_base (tests.test_actividad3.TestModelo.test_t09_arbol_supera_linea_base) ... ok
+test_t10_detecta_congestion_alta (tests.test_actividad3.TestModelo.test_t10_detecta_congestion_alta) ... ok
+test_t11_matriz_confusion_suma_prueba (tests.test_actividad3.TestModelo.test_t11_matriz_confusion_suma_prueba) ... ok
+test_t12_predice_solo_clases_validas (tests.test_actividad3.TestModelo.test_t12_predice_solo_clases_validas) ... ok
+test_t13_entrenamiento_determinista (tests.test_actividad3.TestModelo.test_t13_entrenamiento_determinista) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 11.875s
+
+OK

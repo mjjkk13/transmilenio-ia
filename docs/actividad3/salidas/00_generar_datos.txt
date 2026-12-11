@@ -1,0 +1,9 @@
+estaciones_atributos.csv              67 filas x 10 columnas
+observaciones_congestion.csv       33768 filas x 11 columnas
+perfiles_demanda_estaciones.csv       67 filas x 39 columnas
+
+Distribución de nivel_congestion:
+nivel_congestion
+bajo     25559
+medio     6498
+alto      1711

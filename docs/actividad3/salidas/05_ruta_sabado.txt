@@ -1,0 +1,22 @@
+Escenario: día sabado, 10:00, lluvia=no, evento=no
+Niveles predichos: {'bajo': 64, 'medio': 3}
+Estaciones con congestión ALTA (0): ninguna
+
+=== Ruta sin considerar congestión ===
+Portal Sur -> Venecia -> Alquería -> NQS Calle 38A Sur -> Santa Isabel -> Comuneros -> Ricaurte -> De La Sabana -> Av. Jiménez -> Calle 19 -> Calle 26 -> Calle 45 -> Calle 57 -> Calle 72 -> Calle 76 -> Héroes -> Calle 85 -> Calle 100
+  1. Tome la troncal G (NQS Sur) en Portal Sur y baje en Ricaurte (6 estaciones).
+  2. Haga transbordo y tome la troncal F (Américas) en Ricaurte y baje en Av. Jiménez (2 estaciones).
+  3. Haga transbordo y tome la troncal A (Caracas) en Av. Jiménez y baje en Héroes (7 estaciones).
+  4. Haga transbordo y tome la troncal B (Autonorte) en Héroes y baje en Calle 100 (2 estaciones).
+Tiempo estimado: 74.3 min | Transbordos: 3
+
+=== Ruta con la congestión predicha ===
+Portal Sur -> Venecia -> Alquería -> NQS Calle 38A Sur -> Santa Isabel -> Comuneros -> Ricaurte -> De La Sabana -> Av. Jiménez -> Calle 19 -> Calle 26 -> Calle 45 -> Calle 57 -> Calle 72 -> Calle 76 -> Héroes -> Calle 85 -> Calle 100
+  1. Tome la troncal G (NQS Sur) en Portal Sur y baje en Ricaurte (6 estaciones).
+  2. Haga transbordo y tome la troncal F (Américas) en Ricaurte y baje en Av. Jiménez (2 estaciones).
+  3. Haga transbordo y tome la troncal A (Caracas) en Av. Jiménez y baje en Héroes (7 estaciones).
+  4. Haga transbordo y tome la troncal B (Autonorte) en Héroes y baje en Calle 100 (2 estaciones).
+Tiempo estimado: 74.3 min | Transbordos: 3
+
+Estaciones congestionadas por las que pasa la ruta elegida (+4 min c/u): ninguna
+Diferencia de tiempo: +0.0 min

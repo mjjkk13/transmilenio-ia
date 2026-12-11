@@ -1,0 +1,51 @@
+Registros: 33768  (entrenamiento 27014, prueba 6754)
+Distribución de clases: {'bajo': 25559, 'medio': 6498, 'alto': 1711}
+Mejor profundidad (validación cruzada 5 pliegues): None  F1 macro CV = 0.7869
+
+Comparación en el conjunto de prueba:
+                             modelo  exactitud  f1_macro  recall_alto
+   Línea base (clase más frecuente)     0.7569    0.2872       0.0000
+                Regresión logística     0.6593    0.5395       0.7076
+       Árbol de decisión (prof. 21)     0.8737    0.7964       0.9240
+Árbol de decisión legible (prof. 3)     0.5845    0.5357       0.5877
+     Bosque aleatorio (200 árboles)     0.8894    0.8243       0.9006
+
+Matriz de confusión (filas = real, columnas = predicho): ['bajo', 'medio', 'alto']
+[[4535  550   27]
+ [  80 1050  170]
+ [   0   26  316]]
+
+              precision    recall  f1-score   support
+
+        bajo      0.983     0.887     0.932      5112
+       medio      0.646     0.808     0.718      1300
+        alto      0.616     0.924     0.739       342
+
+    accuracy                          0.874      6754
+   macro avg      0.748     0.873     0.796      6754
+weighted avg      0.899     0.874     0.881      6754
+
+Reglas del árbol de profundidad 3:
+|--- tipo_dia_habil <= 0.50
+|   |--- capacidad_pax_hora <= 7470.00
+|   |   |--- evento <= 0.50
+|   |   |   |--- class: bajo
+|   |   |--- evento >  0.50
+|   |   |   |--- class: alto
+|   |--- capacidad_pax_hora >  7470.00
+|   |   |--- tipo_dia_sabado <= 0.50
+|   |   |   |--- class: bajo
+|   |   |--- tipo_dia_sabado >  0.50
+|   |   |   |--- class: medio
+|--- tipo_dia_habil >  0.50
+|   |--- capacidad_pax_hora <= 7470.00
+|   |   |--- hora <= 19.50
+|   |   |   |--- class: medio
+|   |   |--- hora >  19.50
+|   |   |   |--- class: bajo
+|   |--- capacidad_pax_hora >  7470.00
+|   |   |--- hora <= 20.50
+|   |   |   |--- class: alto
+|   |   |--- hora >  20.50
+|   |   |   |--- class: medio
+

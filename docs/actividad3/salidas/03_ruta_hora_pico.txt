@@ -1,0 +1,24 @@
+Escenario: día habil, 18:00, lluvia=no, evento=no
+Niveles predichos: {'medio': 37, 'alto': 19, 'bajo': 11}
+Estaciones con congestión ALTA (19): 21 Ángeles, Alcalá, Av. Chile, CAN, Calle 26, Calle 57, Centro Memoria, Gobernación, Héroes, NQS Calle 38A Sur, Olaya, Portal 80, Portal Américas, Portal Eldorado, Portal Norte, Portal Suba, Portal Sur, Portal Tunal, Portal Usme
+
+=== Ruta sin considerar congestión ===
+Portal Usme -> Molinos -> Santa Lucía -> Calle 40 Sur -> Quiroga -> Olaya -> Restrepo -> Hospital -> Tercer Milenio -> Av. Jiménez -> Calle 19 -> Calle 26 -> Centro Memoria -> Av. El Dorado -> Gobernación -> CAN
+  1. Tome la troncal H (Caracas Sur) en Portal Usme y baje en Tercer Milenio (8 estaciones).
+  2. Haga transbordo y tome la troncal A (Caracas) en Tercer Milenio y baje en Calle 26 (3 estaciones).
+  3. Camine desde Calle 26 hasta Centro Memoria.
+  4. Haga transbordo y tome la troncal K (Calle 26) en Centro Memoria y baje en CAN (3 estaciones).
+Tiempo estimado: 64.0 min | Transbordos: 2
+
+=== Ruta con la congestión predicha ===
+Portal Usme -> Molinos -> Santa Lucía -> Calle 40 Sur -> Quiroga -> Olaya -> Restrepo -> Hospital -> Tercer Milenio -> Av. Jiménez -> De La Sabana -> Ricaurte -> Paloquemao -> CAD -> Av. El Dorado -> Gobernación -> CAN
+  1. Tome la troncal H (Caracas Sur) en Portal Usme y baje en Tercer Milenio (8 estaciones).
+  2. Haga transbordo y tome la troncal A (Caracas) en Tercer Milenio y baje en Av. Jiménez (1 estación).
+  3. Haga transbordo y tome la troncal F (Américas) en Av. Jiménez y baje en Ricaurte (2 estaciones).
+  4. Haga transbordo y tome la troncal E (NQS Central) en Ricaurte y baje en Av. El Dorado (3 estaciones).
+  5. Haga transbordo y tome la troncal K (Calle 26) en Av. El Dorado y baje en CAN (2 estaciones).
+Tiempo estimado: 80.5 min | Transbordos: 4
+
+Estaciones congestionadas por las que pasa la ruta elegida (+4 min c/u): Olaya, Gobernación, CAN
+El sistema CAMBIÓ la ruta para evitar estaciones congestionadas.
+Diferencia de tiempo: +16.5 min

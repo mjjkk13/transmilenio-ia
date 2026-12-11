@@ -1,0 +1,4 @@
+Validación temporal: entrenamiento antes de 2026-03-23 (25326 registros), prueba desde 2026-03-23 (8442 registros)
+           modelo  exactitud  f1_macro  recall_alto
+       Línea base     0.8027    0.2968       0.0000
+Árbol de decisión     0.8971    0.7926       0.9151
